@@ -1,0 +1,18 @@
+{
+  "blogs": [
+    {
+      "id": "1",
+      "title": "My First Blog",
+      "author": "Anisha",
+      "content": "Welcome to my first blog. This is a sample blog post created for the React assignment.",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "2",
+      "title": "Learning React",
+      "author": "Anisha",
+      "content": "React is a JavaScript library used to build interactive user interfaces.",
+      "date": "2026-12-16"
+    }
+  ]
+}
